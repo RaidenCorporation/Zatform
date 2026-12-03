@@ -19,9 +19,16 @@ Zatform is available as an Android APK, as there might be an upcoming Windows re
 
 # ⚙️ Core Features
 **Online:** Zatform is an online game, meaning you can engage with other players and fight with them.
+
 **Bosses:** Pick up a stone using the pickup button next to a stone and click the attack button to break a cage to free a boss that follows and attacks you.
+
 **Multiplayer Co-op:** Click your profile in the top left corner and scroll down to find the Multiplayer section. The game will create a unique room code, which you can then share to your friends and they will enter the code and you can play with each other. Note that you cannot attack your friends in co-op mode, and they cannot attack you.
+
 **Weapons & Cosmetics Shop:** A weapons shop to buy better, stronger weapons and a cosmetics shop to buy new colours and hats.
+
+**Build:** Build your own structures.
+
+**Friends, Messages & More:** Make friends, send them messages, use voice chat, emotes and more!
 
 New features coming soon, stay tuned! If you want to request a new update, email me at **raidencorpofficial@gmail.com**.
 

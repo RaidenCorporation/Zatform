@@ -1,3 +1,9 @@
+<img width="500" height="500" alt="1000343490" src="https://github.com/user-attachments/assets/05f971c8-9f4e-407f-9ab0-08c32267c504" />
+
+[![Download Zatform](https://img.shields.io/sourceforge/dt/zatform.svg?style=for-the-badge&color=39A7FF)](https://sourceforge.net/projects/zatform/files/latest/download)
+[![Version](https://img.shields.io/badge/version-v4-B39DDB?style=for-the-badge)](RaidenCorporation/Zatform)
+
+
 **Zatform** is an online platformer game where you fight other players and bosses and collect coins to buy new skins and weapons.
 
 # 🖥️ Platform Availability
